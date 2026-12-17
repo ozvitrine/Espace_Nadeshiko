@@ -549,7 +549,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   const tsec=$("#ateliers"), track=$("#ateliers-list");
   (function loop(){
     const r=bloom.getBoundingClientRect(), p=clamp(-r.top/(bloom.offsetHeight-innerHeight));
-    if(Math.abs(p-last)>.0005){last=p;draw(p);
+    if(Math.abs(p-last)>.0005||(window.__PETALS_LIVE&&r.bottom>0)){last=p;draw(p);
       beats.forEach((b,i)=>{const[a,s,e,z]=WIN[i];const o=p<s?clamp((p-a)/(s-a)):p>e?1-clamp((p-e)/(z-e)):1;b.style.opacity=o;b.style.transform=`translateY(${p<s?(1-o)*40:p>e?-(1-o)*40:0}px)`;b.classList.toggle("on",o>.6)});
       $("#cue").style.opacity=1-clamp(p*8);}
     const tr=tsec.getBoundingClientRect(), tp=clamp(-tr.top/(tsec.offsetHeight-innerHeight));
