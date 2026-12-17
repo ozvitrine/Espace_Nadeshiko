@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace Nadeshiko · Cours de japonais et culture japonaise à Paris 15</title>
+<meta name="description" content="Espace Nadeshiko, école de japonais et ateliers de culture japonaise à Paris 15e depuis 2011 : cours collectifs adultes et ados, cours particuliers, formation certifiante CPF, kimono, calligraphie.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LanguageSchool","name":"Espace Nadeshiko","telephone":"+33183966933","email":"nadeshiko.yk@gmail.com","foundingDate":"2011","address":{"@type":"PostalAddress","streetAddress":"2 bis rue Tiphaine","postalCode":"75015","addressLocality":"Paris","addressCountry":"FR"},"sameAs":["https://www.facebook.com/coursdejaponaisaparis15"]}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0} a{color:inherit} button{font:inherit;cursor:pointer} img,svg{display:block}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+[hidden]{display:none!important}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+.nav{display:flex;gap:30px;align-items:center;white-space:nowrap}
+.nav a{text-decoration:none}
+.burger{display:none;background:none;border:0;font-size:1.6rem;color:inherit}
+.mnav{display:none}
+.seal{display:inline-grid;place-items:center;width:58px;height:58px;background:var(--red);color:#fff;border-radius:8px;font-family:var(--jp);font-size:1.05rem;line-height:1.05;text-align:center;transform:rotate(-4deg);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.c-card{position:relative;display:flex;flex-direction:column}
+.c-card h3,.a-card h3{margin:6px 0 8px}
+.c-foot{margin-top:auto;padding-top:16px;display:flex;flex-direction:column;gap:2px}
+.c-price{font-weight:700}
+.c-note{font-size:.82rem;opacity:.75}
+.c-more,.a-more{align-self:flex-start;margin-top:14px;background:none;border:0;padding:0;font-weight:700;font-size:.85rem;color:var(--red)}
+.c-more:hover,.a-more:hover{text-decoration:underline}
+.c-tag{position:absolute;top:14px;right:14px;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:20px;background:var(--red);color:#fff}
+.c-num{font-size:.75rem;letter-spacing:.2em;opacity:.6}
+.c-jp,.a-jp{font-family:var(--jp);font-size:2rem;line-height:1;color:var(--red);margin-top:8px}
+.a-card{display:flex;flex-direction:column}
+.a-prices{list-style:none;margin-top:14px}
+.a-prices li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.plan{width:100%;border-collapse:collapse}
+.plan th{text-align:left;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7;padding:10px 12px;border-bottom:1px solid var(--line)}
+.plan td{padding:14px 12px;border-bottom:1px solid var(--line)}
+.pl{display:inline-block;font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:20px}
+.pl.open{background:var(--ok-bg,#e3f3e6);color:var(--ok,#1f7a3a)}
+.pl.full{background:var(--line);opacity:.8}
+#etapes{list-style:none;display:grid;gap:18px}
+#etapes li{display:flex;gap:16px;align-items:flex-start}
+.e-n{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--red);color:#fff}
+#etapes p{opacity:.8;font-size:.92rem}
+.kana{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.kana-k{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.kana-big{font-family:var(--jp);font-size:5rem;line-height:1.1;color:var(--red)}
+.kana-rom{font-size:1.1rem;letter-spacing:.2em}
+.kana-next{background:none;border:0;color:inherit;opacity:.7;font-size:.82rem;margin-top:6px}
+.kana-next:hover{opacity:1}
+.finder .q-k{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.finder h4{font-size:1.5rem;margin:8px 0 16px}
+.q-opts{display:flex;flex-wrap:wrap;gap:10px}
+.q-opt{border:1px solid var(--line);background:transparent;color:inherit;padding:12px 18px;border-radius:40px;transition:.25s}
+.q-opt:hover{border-color:var(--red);color:var(--red)}
+.q-res p{opacity:.85;margin-bottom:16px}
+.q-actions{display:flex;gap:10px;flex-wrap:wrap}
+.q-go{background:var(--red);color:#fff;border:0;padding:12px 20px;border-radius:40px;font-weight:700}
+.q-again{background:none;border:1px solid var(--line);color:inherit;padding:12px 20px;border-radius:40px}
+.f{display:grid;gap:14px}
+.f label{display:grid;gap:6px;font-size:.85rem;font-weight:600}
+.f input,.f select,.f textarea{font:inherit;font-weight:400;padding:12px 14px;border:1px solid var(--line);background:var(--field,#fff);color:inherit;border-radius:var(--radius,4px)}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid var(--red);outline-offset:1px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f-btn{background:var(--red);color:#fff;border:0;padding:15px;font-weight:700;letter-spacing:.06em;border-radius:var(--radius,4px)}
+.f-err{color:var(--red);font-size:.88rem}
+.f-ok{font-size:.9rem;font-weight:600}
+.f-hint{font-size:.8rem;opacity:.65}
+.ci{list-style:none;display:grid;gap:16px}
+.ci li{display:grid;gap:2px}
+.ci b{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.ci a{font-weight:600}
+.rules{font-size:.88rem;opacity:.8;margin-top:22px}
+.credit{font-size:.8rem;opacity:.8}
+.credit a{text-decoration:underline}
+@media(max-width:900px){.nav{display:none}.burger{display:block}
+ .mnav.open{display:flex;flex-direction:column;gap:16px;padding:20px 4vw;position:fixed;left:0;right:0;top:var(--hdr,70px);z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
+ .f2{grid-template-columns:1fr}
+ .plan th:nth-child(3),.plan td:nth-child(3){display:none}}
+
+:root{--bg:#f4ecdc;--ink:#4e1f0f;--red:#d9382a;--gold:#b8925a;--line:rgba(78,31,15,.18);--jp:"Shippori Mincho",serif;--serif:"Shippori Mincho",Georgia,serif;--field:#fffaf0;--hdr:84px}
+body{font-family:Lato,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .35' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E")}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;color:var(--ink)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);text-align:center;color:var(--red)}
+.lead{text-align:center;max-width:60ch;margin:12px auto 0;opacity:.85}
+.mizu{display:flex;align-items:center;justify-content:center;gap:0;margin:0 auto 18px;color:var(--red);width:min(420px,80%)}
+.mizu i{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--red))}.mizu i+svg+i{background:linear-gradient(90deg,var(--gold),transparent)}
+.mizu svg{width:54px;height:30px;margin:0 6px}
+header{position:sticky;top:0;z-index:50;background:rgba(244,236,220,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .in{height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand b{display:block;font-family:var(--serif);font-size:1.35rem;letter-spacing:.06em}
+.brand small{display:block;font-size:.72rem;opacity:.75}
+.nav a{font-size:.88rem;font-weight:700}.nav a:hover{color:var(--red)}
+.nav-cta{border:1px solid var(--gold);padding:10px 18px;border-radius:3px;color:var(--ink)}
+section{padding:90px 0}
+.hero{padding:70px 0 90px;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero .eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.15;margin:14px 0 18px}
+.hero h1 span{color:var(--red)}
+.hero p{max-width:52ch;font-size:1.05rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:14px 24px;border-radius:3px;font-weight:700;text-decoration:none;font-size:.92rem}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#b82a1e}
+.btn-line{border:1px solid var(--ink)}.btn-line:hover{background:var(--ink);color:var(--bg)}
+.hero-art{position:relative;aspect-ratio:1;max-width:460px;justify-self:center;width:100%}
+.hero-art .sun{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f0644f,var(--red) 70%)}
+.hero-art .fl{position:absolute;color:#f6c6c9;width:30%;animation:sway 7s ease-in-out infinite;--flower-heart:#d9382a}
+.hero-art .f1{left:-4%;bottom:6%}.hero-art .f2{right:0;top:2%;width:22%;animation-delay:-2s;color:#fff}.hero-art .f3{right:12%;bottom:-2%;width:18%;animation-delay:-4s}
+.hero-art .vt{position:absolute;right:20%;top:20%;writing-mode:vertical-rl;font-family:var(--jp);font-size:clamp(1.6rem,3.2vw,2.6rem);color:#fff;letter-spacing:.3em}
+@keyframes sway{50%{transform:rotate(12deg) translateY(-8px)}}
+.facts{display:flex;flex-wrap:wrap;gap:34px;margin-top:40px}
+.facts b{display:block;font-family:var(--serif);font-size:1.8rem;color:var(--red);line-height:1}
+.facts span{font-size:.85rem}
+.card-bg{background:#fffaf0;border:1px solid var(--line);box-shadow:0 10px 30px rgba(78,31,15,.06)}
+#cours-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.c-card{padding:30px 26px}
+#cours-list .c-card{background:#fffaf0;border:1px solid var(--line);border-top:4px solid var(--red)}
+.c-card h3,.a-card h3{font-size:1.35rem}
+#cours-list .c-card:first-child{grid-column:span 2}
+.plan-wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;margin-top:46px;align-items:start}
+.plan{background:#fffaf0;border:1px solid var(--line)}
+.side{padding:30px;background:#fffaf0;border:1px solid var(--line)}
+.side h3{margin-bottom:14px}
+.price-tags{display:flex;gap:12px;margin-bottom:22px}
+.price-tags div{flex:1;text-align:center;padding:14px;border:1px dashed var(--gold)}
+.price-tags b{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--red)}
+#ateliers{background:linear-gradient(transparent,rgba(184,146,90,.12))}
+#ateliers-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.a-card{padding:30px 26px;background:#fffaf0;border:1px solid var(--line);text-align:center}
+.a-card .a-jp{font-size:3rem;margin:0 auto}
+.a-prices li{text-align:left}
+.a-more{align-self:center}
+.rules{text-align:center}
+.ecole .g{display:grid;grid-template-columns:1fr 1fr 320px;gap:40px;margin-top:46px;align-items:start}
+.ecole ul{padding-left:20px}
+.ecole li{margin:6px 0}
+.kana{padding:30px;background:#fffaf0;border:1px solid var(--line)}
+.finder{max-width:760px;margin:40px auto 0;padding:36px;background:#fffaf0;border:1px solid var(--line);text-align:center}
+.finder .q-opts{justify-content:center}
+.contact .g{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;margin-top:46px}
+.contact .f{padding:32px;background:#fffaf0;border:1px solid var(--line)}
+footer{background:var(--ink);color:#f4ecdc;padding:40px 0}
+footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){.hero .g,.plan-wrap,.ecole .g,.contact .g{grid-template-columns:1fr}#cours-list,#ateliers-list{grid-template-columns:1fr}#cours-list .c-card:first-child{grid-column:auto}}
+
+</style>
+</head>
+<body>
+
+<header><div class="wrap in">
+  <a class="brand" href="#"><span class="seal" lang="ja" aria-hidden="true">撫<br>子</span><span><b>ESPACE NADESHIKO</b><small>École de langue et de culture japonaise · Paris 15e</small></span></a>
+  <nav class="nav" aria-label="Navigation principale"><a href="#cours">Cours</a><a href="#planning-s">Planning</a><a href="#ateliers">Ateliers</a><a href="#ecole">L'école</a><a href="#contact" class="nav-cta">Nous contacter</a></nav>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+<nav class="mnav" id="mnav"><a href="#cours">Cours</a><a href="#planning-s">Planning</a><a href="#ateliers">Ateliers</a><a href="#ecole">L'école</a><a href="#contact">Nous contacter</a></nav>
+<main>
+<section class="hero"><div class="wrap g">
+  <div class="reveal">
+    <span class="eyebrow">Depuis 2011 · Paris 15e</span>
+    <h1>Apprendre le japonais <span>en petit groupe</span>, comme en famille</h1>
+    <p>Cours de japonais pour adultes et ados, cours particuliers, formation certifiante et ateliers de culture japonaise : kimono, calligraphie, conversation de voyage.</p>
+    <div class="btns"><a class="btn btn-red" href="#cours">Découvrir les cours</a><a class="btn btn-line" href="#contact">Réserver un cours d'essai</a></div>
+    <div class="facts"><div><b class="since"></b><span>ans d'enseignement</span></div><div><b>4 à 8</b><span>élèves par groupe</span></div><div><b>A1 → C2</b><span>tous les niveaux</span></div><div><b>Qualiopi</b><span>formation éligible CPF</span></div></div>
+  </div>
+  <div class="hero-art reveal" aria-hidden="true"><div class="sun"></div><span class="vt" lang="ja">日本語</span>
+    <div class="fl f1"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><path transform="rotate(0 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(72 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(144 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(216 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(288 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/></g><circle cx="50" cy="50" r="7" fill="var(--flower-heart,#fff)"/></svg></div><div class="fl f2"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><path transform="rotate(0 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(72 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(144 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(216 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(288 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/></g><circle cx="50" cy="50" r="7" fill="var(--flower-heart,#fff)"/></svg></div><div class="fl f3"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><path transform="rotate(0 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(72 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(144 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(216 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/><path transform="rotate(288 50 50)" d="M50 50 C40 38 36 22 40 10 L44 16 L47 8 L50 15 L53 8 L56 16 L60 10 C64 22 60 38 50 50Z"/></g><circle cx="50" cy="50" r="7" fill="var(--flower-heart,#fff)"/></svg></div></div>
+</div></section>
+
+<section id="cours"><div class="wrap">
+  <div class="mizu" aria-hidden="true"><i></i><svg viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 15 C14 15 18 4 26 6 C34 8 30 22 22 22 C16 22 18 10 30 10 C42 10 44 22 38 22 C30 22 26 8 34 6 C42 4 46 15 58 15"/></svg><i></i></div><h2 class="reveal">Cours de japonais à Paris 15</h2>
+  <p class="lead reveal">Des professeurs japonais certifiés pour l'enseignement du japonais langue étrangère, une méthode maison et des supports offerts.</p>
+  <div id="cours-list"></div>
+</div></section>
+
+<section id="planning-s"><div class="wrap">
+  <div class="mizu" aria-hidden="true"><i></i><svg viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 15 C14 15 18 4 26 6 C34 8 30 22 22 22 C16 22 18 10 30 10 C42 10 44 22 38 22 C30 22 26 8 34 6 C42 4 46 15 58 15"/></svg><i></i></div><h2 class="reveal">Planning des cours adultes 2026-2027</h2>
+  <p class="lead reveal">Cours en présentiel, deux heures par semaine. Un court test oral d'environ 10 minutes permet de trouver votre groupe si vous avez déjà des bases.</p>
+  <div class="plan-wrap"><div id="planning" class="reveal"></div>
+    <aside class="side reveal"><div class="price-tags"><div><b>20 €</b>cours d'essai</div><div><b>30 €</b>inscription</div></div><h3>S'inscrire en 4 étapes</h3><ol id="etapes"></ol></aside></div>
+</div></section>
+
+<section id="ateliers"><div class="wrap">
+  <div class="mizu" aria-hidden="true"><i></i><svg viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 15 C14 15 18 4 26 6 C34 8 30 22 22 22 C16 22 18 10 30 10 C42 10 44 22 38 22 C30 22 26 8 34 6 C42 4 46 15 58 15"/></svg><i></i></div><h2 class="reveal">Ateliers de culture japonaise</h2>
+  <p class="lead reveal">Seul, à deux ou entre amis : un moment de culture japonaise à vivre ou à offrir.</p>
+  <div id="ateliers-list"></div><p class="rules">Réservation au moins une semaine à l'avance · annulation ou report gratuit jusqu'à 48 h avant · ateliers à offrir (surtout en semaine avant 18 h, à voir avec l'école) · formules sur mesure sur demande.</p>
+</div></section>
+
+<section id="ecole" class="ecole"><div class="wrap">
+  <div class="mizu" aria-hidden="true"><i></i><svg viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 15 C14 15 18 4 26 6 C34 8 30 22 22 22 C16 22 18 10 30 10 C42 10 44 22 38 22 C30 22 26 8 34 6 C42 4 46 15 58 15"/></svg><i></i></div><h2 class="reveal">L'école</h2>
+  <div class="g">
+    <div class="reveal"><h3>Une école à taille humaine</h3><p>Installée dans le 15e arrondissement depuis 2011, Espace Nadeshiko est dédiée à la langue et à la culture du Japon. On y apprend dans une ambiance conviviale et familiale, en petits groupes.</p></div>
+    <div class="reveal"><h3>Nos méthodes</h3><ul><li>Formation sur mesure, en cours individuels ou collectifs</li><li>Théorie, exercices pratiques et mises en situation</li><li>Supports tirés de la vie de tous les jours</li><li>Évaluation continue et suivi par le formateur</li></ul></div>
+    <div class="kana" id="kana"><span class="kana-k">Le kana du jour</span><span class="kana-big" lang="ja"></span><span class="kana-rom"></span><button class="kana-next" type="button">Un autre →</button></div>
+  </div>
+  <h2 class="reveal" style="margin-top:80px">Quel cours pour moi ?</h2>
+  <div class="finder" id="finder" aria-live="polite"></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="mizu" aria-hidden="true"><i></i><svg viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 15 C14 15 18 4 26 6 C34 8 30 22 22 22 C16 22 18 10 30 10 C42 10 44 22 38 22 C30 22 26 8 34 6 C42 4 46 15 58 15"/></svg><i></i></div><h2 class="reveal">Nous contacter</h2>
+  <div class="g"><div class="reveal"><ul class="ci">
+  <li><b>Adresse</b><span>2 bis rue Tiphaine, 75015 Paris</span><a href="https://www.google.com/maps/dir/?api=1&destination=2+bis+rue+Tiphaine+75015+Paris" target="_blank" rel="noopener">Itinéraire →</a></li>
+  <li><b>Téléphone</b><a href="tel:+33183966933">01 83 96 69 33</a></li>
+  <li><b>E-mail</b><a href="mailto:nadeshiko.yk@gmail.com">nadeshiko.yk@gmail.com</a></li>
+  <li><b>Visites</b><span>Sur rendez-vous uniquement : l'équipe n'est pas toujours sur place.</span></li>
+  <li><b>Accessibilité</b><span>Salle accessible aux personnes à mobilité réduite sur demande ; sanitaires non adaptés.</span></li>
+  <li><b>Facebook</b><a href="https://www.facebook.com/coursdejaponaisaparis15" target="_blank" rel="noopener">Cours de japonais à Paris 15</a></li>
+</ul></div><form class="f" id="contact-form" novalidate>
+  <label>Sujet<select id="f-sujet"></select></label>
+  <label>Votre niveau (facultatif)<select id="f-niveau"><option value="">—</option><option>Grand débutant</option><option>Faux débutant (A2)</option><option>Intermédiaire (B1–B2)</option><option>Avancé (C1–C2)</option></select></label>
+  <div class="f2"><label>Prénom et nom<input id="f-nom" autocomplete="name"></label><label>Téléphone<input id="f-tel" type="tel" autocomplete="tel"></label></div>
+  <label>E-mail<input id="f-mail" type="email" autocomplete="email"></label>
+  <label>Message (facultatif)<textarea id="f-msg" rows="3"></textarea></label>
+  <p class="f-err" id="f-err" hidden>Merci d'indiquer le sujet, votre nom et un e-mail ou un téléphone.</p>
+  <button type="submit" class="f-btn">Préparer mon message</button>
+  <p class="f-ok" id="f-ok" hidden>Votre messagerie s'ouvre avec le message prêt : il ne reste qu'à l'envoyer.</p>
+  <p class="f-hint">Le message s'ouvre dans votre messagerie, adressé à l'école.</p>
+</form></div>
+</div></section>
+</main>
+<footer><div class="wrap in"><span>Espace Nadeshiko · Cours et ateliers de langue, de culture et d'artisanat · © <span class="year"></span></span><span class="credit"><span>Maquette réalisée par <a href="https://ozvitrine.github.io/Oz-Vitrine/" target="_blank" rel="noopener">Oz-Vitrine</a> · <a href="https://www.youtube.com/@OzVitrine" target="_blank" rel="noopener">▶ YouTube Oz Vitrine</a> · <a href="index.html">Toutes les propositions</a></span></span></div></footer>
+
+<script>
+/* =====================================================================
+   DONNÉES D'ESPACE NADESHIKO — à mettre à jour ici
+   (relevées sur espace-nadeshiko.fr en décembre 2026)
+   ===================================================================== */
+const ECOLE = {
+  nom: "Espace Nadeshiko",
+  adresse: "2 bis rue Tiphaine, 75015 Paris",
+  tel: "01 83 96 69 33", telHref: "+33183966933",
+  email: "nadeshiko.yk@gmail.com",
+  facebook: "https://www.facebook.com/coursdejaponaisaparis15",
+  depuis: 2011,
+};
+
+const COURS = [
+  { id:"adultes", jp:"大人", t:"Cours collectif adultes",
+    d:"De petits groupes conviviaux, du grand débutant (A1) au niveau avancé (C1–C2), avec la méthode maison et des supports offerts.",
+    prix:"651 € à 777 € l'année", note:"31 à 37 séances · 52 à 72 h", tag:"Le plus demandé" },
+  { id:"ados", jp:"子供", t:"Cours collectif ados",
+    d:"Dès 10 ans, des cours ludiques rythmés par des jeux interactifs pour apprendre en s'amusant.",
+    prix:"Sur demande", note:"À partir de 10 ans" },
+  { id:"particuliers", jp:"個人", t:"Cours particuliers",
+    d:"Un programme taillé pour vous, à l'école ou à distance par Zoom, à votre rythme.",
+    prix:"Sur demande", note:"Sur place ou en visio" },
+  { id:"cpf", jp:"資格", t:"Formation certifiante",
+    d:"Formation finançable par le CPF ou l'employeur, avec la certification LILATE. Organisme certifié Qualiopi.",
+    prix:"1 203 € (62 h) · 1 368 € (72 h)", note:"Éligible CPF · Qualiopi" },
+  { id:"stage", jp:"夏期", t:"Stage intensif d'été",
+    d:"Une immersion avec des cours chaque jour, à distance, pour progresser vite pendant l'été.",
+    prix:"Sur demande", note:"À distance" },
+];
+
+const ATELIERS = [
+  { id:"kimono", jp:"着物", t:"Habillage de kimono",
+    d:"Découvrez l'art de revêtir le kimono, étape par étape, accompagné par une professeure japonaise.",
+    tarifs:[["1 h 30 · 1 personne","50 €"],["2 h · 2 personnes","90 €"],["2 h · 4 personnes","180 €"]] },
+  { id:"calligraphie", jp:"書道", t:"Initiation à la calligraphie",
+    d:"Pinceau, encre et papier : les gestes du shodō pour tracer vos premiers caractères.",
+    tarifs:[["1 h · 1 personne","50 €"],["1 h · 2 personnes","90 €"]] },
+  { id:"voyage", jp:"旅行", t:"Conversation pour le voyage",
+    d:"Le japonais essentiel avant de partir : se présenter, commander, demander son chemin. Deux séances conseillées.",
+    tarifs:[["1 h · 1 personne","50 €"],["1 h · 2 personnes","90 €"]] },
+];
+
+// Planning des cours collectifs adultes 2026-2027 (places : état relevé en décembre 2026, à mettre à jour)
+const PLANNING = [
+  { jour:"Mardi",    h:"15 h 00 – 17 h 00", prix:"756 €", places:"3 places" },
+  { jour:"Jeudi",    h:"19 h 00 – 21 h 00", prix:"777 €", places:"Complet" },
+  { jour:"Vendredi", h:"19 h 00 – 21 h 00", prix:"693 €", places:"Complet" },
+  { jour:"Samedi",   h:"14 h 10 – 16 h 10", prix:"651 €", places:"Complet" },
+];
+
+const ETAPES = [
+  ["Écrire à l'école", "Pour vérifier les places et poser vos questions."],
+  ["S'inscrire", "Remplir le formulaire et régler les 30 € de frais d'inscription."],
+  ["Recevoir la confirmation", "Par e-mail, puis un rappel une semaine avant la rentrée."],
+  ["Commencer", "Le règlement du trimestre se fait le premier jour, en une ou plusieurs fois."],
+];
+
+const KANA = [["あ","a"],["い","i"],["う","u"],["え","e"],["お","o"],["か","ka"],["き","ki"],["く","ku"],["け","ke"],["こ","ko"],["さ","sa"],["し","shi"],["す","su"],["せ","se"],["そ","so"],["た","ta"],["ち","chi"],["つ","tsu"],["て","te"],["と","to"],["な","na"],["に","ni"],["ぬ","nu"],["ね","ne"],["の","no"],["は","ha"],["ひ","hi"],["ふ","fu"],["へ","he"],["ほ","ho"],["ま","ma"],["み","mi"],["む","mu"],["め","me"],["も","mo"],["や","ya"],["ゆ","yu"],["よ","yo"],["ら","ra"],["り","ri"],["る","ru"],["れ","re"],["ろ","ro"],["わ","wa"],["を","wo"],["ん","n"]];
+
+/* ===================================================================== */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const allTitles=[...COURS,...ATELIERS].map(x=>x.t);
+
+function renderCommon(){
+  const C=$("#cours-list");
+  if(C) C.innerHTML=COURS.map((c,i)=>`<article class="c-card" data-id="${c.id}">
+    ${c.tag?`<span class="c-tag">${c.tag}</span>`:""}
+    <span class="c-num">${String(i+1).padStart(2,"0")}</span><span class="c-jp" lang="ja">${c.jp}</span>
+    <h3>${c.t}</h3><p>${c.d}</p>
+    <div class="c-foot"><span class="c-price">${c.prix}</span><span class="c-note">${c.note}</span></div>
+    <button class="c-more" data-ask="${c.t}">Se renseigner →</button></article>`).join("");
+
+  const A=$("#ateliers-list");
+  if(A) A.innerHTML=ATELIERS.map(a=>`<article class="a-card" data-id="${a.id}">
+    <span class="a-jp" lang="ja">${a.jp}</span><h3>${a.t}</h3><p>${a.d}</p>
+    <ul class="a-prices">${a.tarifs.map(([k,v])=>`<li><span>${k}</span><b>${v}</b></li>`).join("")}</ul>
+    <button class="a-more" data-ask="${a.t}">Réserver cet atelier →</button></article>`).join("");
+
+  const P=$("#planning");
+  if(P) P.innerHTML=`<table class="plan"><thead><tr><th>Jour</th><th>Horaire</th><th>Tarif annuel</th><th>Places</th></tr></thead><tbody>${
+    PLANNING.map(p=>`<tr><td>${p.jour}</td><td>${p.h}</td><td>${p.prix}</td><td><span class="pl ${p.places==="Complet"?"full":"open"}">${p.places}</span></td></tr>`).join("")}</tbody></table>`;
+
+  const E=$("#etapes");
+  if(E) E.innerHTML=ETAPES.map(([t,d],i)=>`<li><span class="e-n">${i+1}</span><div><b>${t}</b><p>${d}</p></div></li>`).join("");
+
+  // Kana du jour
+  const K=$("#kana");
+  if(K){ const show=()=>{const k=KANA[Math.floor(Math.random()*KANA.length)];K.querySelector(".kana-big").textContent=k[0];K.querySelector(".kana-rom").textContent=k[1]};
+    show(); K.querySelector(".kana-next")?.addEventListener("click",show); }
+
+  // Quel cours pour moi ?
+  const F=$("#finder");
+  if(F){
+    const Q=[
+      {q:"Pour qui ?", o:[["Pour moi, adulte","adulte"],["Pour un ado (10 ans et plus)","ado"]]},
+      {q:"Votre objectif ?", o:[["Apprendre la langue sur l'année","annee"],["Préparer un voyage","voyage"],["Une certification, avec le CPF","cpf"],["Découvrir la culture","culture"]]},
+      {q:"Votre format préféré ?", o:[["En petit groupe","groupe"],["En cours particulier","solo"],["Intensif l'été, à distance","ete"]]},
+    ];
+    let step=0, rep=[];
+    const res=()=>{
+      const [qui,obj,fmt]=rep;
+      let id = qui==="ado"?"ados" : obj==="cpf"?"cpf" : obj==="voyage"?"voyage" : obj==="culture"?"kimono" : fmt==="solo"?"particuliers" : fmt==="ete"?"stage" : "adultes";
+      const x=[...COURS,...ATELIERS].find(c=>c.id===id);
+      return `<div class="q-res"><span class="q-k">Notre conseil</span><h4>${x.t}</h4><p>${x.d}</p>
+        <div class="q-actions"><button class="q-go" data-ask="${x.t}">Demander des informations</button><button class="q-again">Recommencer</button></div></div>`;
+    };
+    const draw=()=>{
+      if(step>=Q.length){F.innerHTML=res();F.querySelector(".q-again").onclick=()=>{step=0;rep=[];draw()};return}
+      const s=Q[step];
+      F.innerHTML=`<div class="q-step"><span class="q-k">Question ${step+1} / ${Q.length}</span><h4>${s.q}</h4>
+        <div class="q-opts">${s.o.map(([l,v])=>`<button class="q-opt" data-v="${v}">${l}</button>`).join("")}</div></div>`;
+      F.querySelectorAll(".q-opt").forEach(b=>b.onclick=()=>{rep.push(b.dataset.v);step++;
+        if(step===2&&(rep[0]==="ado"||rep[1]!=="annee")) step=3; draw()});
+    };
+    draw();
+  }
+
+  // Formulaire de contact → message prêt dans la messagerie
+  const S=$("#f-sujet");
+  if(S) S.innerHTML=`<option value="">Choisir</option>`+allTitles.map(t=>`<option>${t}</option>`).join("")+`<option>Cours d'essai (20 €)</option><option>Bon cadeau</option><option>Autre question</option>`;
+  const form=$("#contact-form");
+  if(form) form.addEventListener("submit",e=>{
+    e.preventDefault();
+    const v=id=>($("#"+id)?.value||"").trim(), err=$("#f-err");
+    if(!v("f-sujet")||!v("f-nom")||!(v("f-mail")||v("f-tel"))){ if(err) err.hidden=false; return }
+    if(err) err.hidden=true;
+    const body=`Bonjour,\n\nJe souhaite des informations sur : ${v("f-sujet")}.\n${v("f-niveau")?"Niveau : "+v("f-niveau")+"\n":""}${v("f-msg")?"\n"+v("f-msg")+"\n":""}\nNom : ${v("f-nom")}\n${v("f-mail")?"E-mail : "+v("f-mail")+"\n":""}${v("f-tel")?"Téléphone : "+v("f-tel")+"\n":""}\nMerci !`;
+    location.href=`mailto:${ECOLE.email}?subject=${encodeURIComponent("Demande d'information – "+v("f-sujet"))}&body=${encodeURIComponent(body)}`;
+    const ok=$("#f-ok"); if(ok) ok.hidden=false;
+  });
+
+  // Boutons « se renseigner » → pré-remplit le sujet et descend au formulaire
+  document.addEventListener("click",e=>{
+    const b=e.target.closest("[data-ask]"); if(!b) return;
+    const s=$("#f-sujet"); if(s){ const o=[...s.options].find(o=>o.text===b.dataset.ask); if(o) s.value=o.text; }
+    const c=$("#contact"); if(c){ window.lenis?window.lenis.scrollTo(c,{offset:-60}):c.scrollIntoView({behavior:"smooth"}); }
+  });
+
+  $$(".year").forEach(y=>y.textContent=new Date().getFullYear());
+  $$(".since").forEach(y=>y.textContent=new Date().getFullYear()-ECOLE.depuis);
+}
+document.addEventListener("DOMContentLoaded",renderCommon);
+
+document.addEventListener("DOMContentLoaded",()=>{
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+  $$(".reveal").forEach(el=>io.observe(el));
+  const b=$("#burger"); if(b) b.onclick=()=>{const n=$("#mnav");n.classList.toggle("open");b.setAttribute("aria-expanded",n.classList.contains("open"))};
+  $$("#mnav a").forEach(a=>a.onclick=()=>$("#mnav").classList.remove("open"));
+});
+
+</script>
+</body>
+</html>
